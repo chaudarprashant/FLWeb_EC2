@@ -1,0 +1,71 @@
+/* Page Background */
+.contact-page {
+  background: linear-gradient(135deg, #ffffff, #96d2f0); /* light gradient */
+  min-height: 100vh;
+  padding: 60px 20px;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Decorative Overlay */
+.contact-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(0, 123, 255, 0.08), transparent),
+              radial-gradient(circle at bottom right, rgba(0, 191, 255, 0.08), transparent);
+  z-index: 0;
+}
+
+/* Card Styling */
+.contact-card {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.7); /* light glass effect */
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 40px 30px;
+  box-shadow: 0 0 20px rgba(150, 210, 240, 0.2);
+  color: #000;
+}
+
+.contact-card h1 {
+  color: #0f1f3d; /* deep blue heading */
+  font-weight: bold;
+}
+
+.contact-card p {
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.contact-card .form-label {
+  color: #333333;
+}
+
+.contact-card .form-control {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: #000;
+}
+
+.contact-card .form-control::placeholder {
+  color: #777777;
+}
+
+.contact-card .btn-primary {
+  background-color: #96d2f0; /* soft sky blue */
+  border: none;
+  font-weight: bold;
+  color: #000;
+}
+
+.contact-card .btn-primary:hover {
+  background-color: #5bbde9; /* slightly deeper blue */
+}
